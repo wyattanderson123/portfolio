@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Services | WebWave Creations</title>
+    <meta name="description" content="WebWave Creations, a fictional web design business site built as a team class project.">
+    <link rel="icon" type="image/png" href="images/favicon-wave.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/webwave.css">
+    <script src="js/webwave.js" defer></script>
+</head>
+<body>
+    <div class="project-banner">
+        <span>WebWave Creations is a fictional business, built as a three-person team class project.</span>
+        <a href="../index.html#projects">&larr; Back to Wyatt's portfolio</a>
+    </div>
+
+    <nav class="navbar">
+        <a class="logo" href="index.html" aria-label="WebWave Creations home"></a>
+        <ul class="nav-links">
+            <li class="has-dropdown">
+                <a href="about.html">About Us</a>
+                <ul class="dropdown">
+                    <li><a href="previous-work.html">Previous Work</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="services.html" aria-current="page">Services</a>
+                <ul class="dropdown">
+                    <li><a href="pricing.html">Pricing</a></li>
+                </ul>
+            </li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <h1 class="page-title">Our Services</h1>
+
+    <div class="services-hero" role="img" aria-label="Illustration of a desk with a computer"></div>
+
+    <h2 class="section-heading">Choose From Our Available Templates:</h2>
+
+    <section class="gallery">
+        <div class="gallery-item template-1"></div>
+        <div class="gallery-item template-2"></div>
+        <div class="gallery-item template-3"></div>
+        <div class="gallery-item template-4"></div>
+        <div class="gallery-item template-5"></div>
+        <div class="gallery-item template-6"></div>
+    </section>
+
+    <section class="custom-site">
+        <h2>Want to Create a Custom Webpage Instead?</h2>
+        <p>At WebWave Creations, we empower you to bring your vision to life. Whether you're dreaming of a sleek, modern aesthetic or a vibrant, playful interface, we have the skills and creativity to make it happen. Our team of experienced designers and developers will work closely with you to ensure that every detail aligns with your unique style and goals. From interactive features to custom animations, the possibilities are endless. Please note that prices may vary depending on the complexity and specific requirements of your project.</p>
+        <a class="pill-button" href="#contact">Tell Us Your Ideas!</a>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="social-links">
+                <div class="footer-links">
+                    <p><a href="about.html">About</a></p>
+                    <p><a href="privacy-policy.html">Privacy Policy</a></p>
+                    <p><a href="sitemap.html">Sitemap</a></p>
+                </div>
+                <a class="social-link" href="#" aria-label="Facebook (demo link)">
+                    <img src="images/icons/facebook.svg" alt="">
+                    <span>Facebook</span>
+                </a>
+                <a class="social-link" href="#" aria-label="Instagram (demo link)">
+                    <img src="images/icons/instagram.svg" alt="">
+                    <span>Instagram</span>
+                </a>
+                <a class="social-link" href="#" aria-label="LinkedIn (demo link)">
+                    <img src="images/icons/linkedin.svg" alt="">
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+
+            <div class="contact-form" id="contact">
+                <h2>Send Us an Email!</h2>
+                <form aria-label="Contact form">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="website">Website:</label>
+                        <input type="url" id="website" name="website" placeholder="Your Website">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </div>
+
+        <p class="copyright">&copy; 2024 WebWave Creations</p>
+    </footer>
+</body>
+</html>

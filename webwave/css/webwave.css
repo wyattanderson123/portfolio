@@ -1,0 +1,818 @@
+/* ==========================================================================
+   WebWave Creations: shared stylesheet for every page
+   (Team class project. Fictional web design business.)
+   ========================================================================== */
+
+/* ---------- Colors ---------- */
+
+:root {
+    --navy-darkest: #00171f;
+    --navy: #003459;
+    --blue: #007ea7;
+    --sky: #00a8e8;
+    --white: #ffffff;
+    --text-soft: rgba(255, 255, 255, 0.8);
+    --text-faint: rgba(255, 255, 255, 0.5);
+}
+
+/* ---------- Reset ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--navy);
+    color: var(--white);
+    font-family: Roboto, Arial, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* ---------- Portfolio banner (top of every page) ---------- */
+
+.project-banner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px 16px;
+    padding: 8px 20px;
+    background-color: #000c10;
+    color: #9fb6c2;
+    font-size: 13px;
+}
+
+.project-banner a {
+    color: var(--sky);
+    white-space: nowrap;
+}
+
+.project-banner a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Navigation ---------- */
+
+.navbar {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px 20px;
+    background-color: var(--navy-darkest);
+    border-bottom: 2px solid var(--blue);
+}
+
+.logo {
+    display: block;
+    width: min(320px, 60vw);
+    height: 60px;
+    background: url(../images/logo.png) left center / contain no-repeat;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+
+.nav-links a {
+    display: block;
+    padding: 20px 16px;
+    color: var(--white);
+    border-radius: 5px;
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+    background-color: var(--blue);
+}
+
+.has-dropdown {
+    position: relative;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 20;
+    width: 200px;
+    padding: 6px;
+    list-style: none;
+    background-color: var(--navy-darkest);
+    border: 1px solid rgba(0, 168, 232, 0.3);
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+}
+
+.dropdown a {
+    padding: 12px 14px;
+}
+
+.has-dropdown:hover .dropdown,
+.has-dropdown:focus-within .dropdown {
+    display: block;
+}
+
+/* ---------- Shared headings and buttons ---------- */
+
+.page-title {
+    margin-top: 40px;
+    text-align: center;
+    font-family: 'Roboto Mono', monospace;
+    font-size: clamp(40px, 6vw, 70px);
+    font-weight: 700;
+}
+
+.pill-button {
+    display: inline-block;
+    padding: 12px 28px;
+    color: var(--white);
+    background-color: var(--blue);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 40px;
+    font-size: 18px;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.pill-button:hover {
+    background-color: var(--navy);
+    border-color: rgba(255, 255, 255, 0.8);
+}
+
+/* ==========================================================================
+   Home page
+   ========================================================================== */
+
+.sale-banner {
+    padding: 14px 10px 10px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.75);
+    background-color: var(--navy);
+    box-shadow: 0 2px 4px rgba(119, 119, 119, 0.47);
+}
+
+.sale-banner strong {
+    display: block;
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+/* The wave photo stays still while the page scrolls over it */
+.home-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    min-height: 700px;
+    padding: 40px 20px;
+    text-align: center;
+    background: url(../images/hero-wave.jpg) center / cover fixed;
+}
+
+.home-hero h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(44px, 7vw, 80px);
+    font-weight: 700;
+    line-height: 1.1;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.home-about {
+    display: flex;
+    justify-content: center;
+    padding: 45px 20px 55px;
+    background-color: var(--navy);
+    box-shadow: 0 -2px 4px rgba(119, 119, 119, 0.47);
+}
+
+.home-about-card {
+    width: min(85%, 1100px);
+    padding: 40px 32px;
+    text-align: center;
+    background-color: var(--sky);
+    border: 5px solid var(--navy-darkest);
+    border-radius: 45px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.47);
+}
+
+.home-about-card h2 {
+    font-size: 32px;
+}
+
+.home-about-card p {
+    margin-top: 20px;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+/* ==========================================================================
+   About Us page
+   ========================================================================== */
+
+.about-us {
+    width: 85%;
+    margin: 40px auto 0;
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    border: 2px solid rgba(0, 166, 232, 0.42);
+}
+
+.about-us-image {
+    flex: 0 0 40%;
+    min-height: 600px;
+    background: url(../images/about-workspace.jpg) center 70% / cover;
+}
+
+.about-us-text {
+    flex: 0 0 45%;
+}
+
+.about-us-text h1 {
+    font-family: 'Roboto Mono', monospace;
+    font-size: clamp(56px, 8vw, 110px);
+    font-weight: 700;
+    letter-spacing: 14px;
+    line-height: 1.15;
+}
+
+.about-us-text p {
+    margin-top: 27px;
+    line-height: 27px;
+    color: var(--text-soft);
+}
+
+.about-us-text h1 + p {
+    margin-top: 80px;
+}
+
+.team-heading {
+    margin-top: 60px;
+    text-align: center;
+    font-family: 'Roboto Mono', monospace;
+    font-size: clamp(36px, 5vw, 60px);
+    font-weight: 700;
+}
+
+.team-grid {
+    width: 85%;
+    margin: 36px auto 200px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3%;
+}
+
+.team-card {
+    padding: 20px 0 40px;
+    text-align: center;
+    background-color: var(--navy);
+    border: 2px solid rgba(0, 166, 232, 0.4);
+}
+
+.team-photo {
+    width: 95%;
+    height: 300px;
+    margin: 0 auto;
+    background-size: cover;
+    background-position: center;
+}
+
+.team-photo--wyatt  { background-image: url(../images/team-wyatt.png); }
+.team-photo--2      { background-image: url(../images/team-member-2.jpg); }
+.team-photo--3      { background-image: url(../images/team-member-3.jpg); }
+
+.team-card h2 {
+    margin-top: 16px;
+    font-size: 28px;
+}
+
+.team-role {
+    margin-top: 4px;
+    color: var(--sky);
+    font-family: 'Roboto Mono', monospace;
+    font-size: 14px;
+}
+
+.team-card p:last-child {
+    width: 90%;
+    margin: 28px auto 0;
+    line-height: 1.5;
+    color: var(--text-soft);
+}
+
+/* ==========================================================================
+   Services page
+   ========================================================================== */
+
+.services-hero {
+    width: 70%;
+    height: 500px;
+    margin: 10px auto 0;
+    border-radius: 20px;
+    background: url(../images/services-desk.jpg) center / cover;
+}
+
+.section-heading {
+    margin: 100px 0 20px;
+    text-align: center;
+    font-size: 32px;
+}
+
+/* Template and previous-work galleries */
+.gallery {
+    width: 80%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 300px;
+    gap: 10px;
+}
+
+.gallery--wide {
+    width: 90%;
+    margin-bottom: 100px;
+}
+
+.gallery-item {
+    border-radius: 20px;
+    background-color: var(--navy-darkest);
+    background-size: cover;
+    background-position: top left;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.04);
+    box-shadow: 0 16px 16px var(--blue);
+}
+
+.template-1 { background-image: url(../images/templates/template-1.jpg); }
+.template-2 { background-image: url(../images/templates/template-2.jpg); }
+.template-3 { background-image: url(../images/templates/template-3.jpg); }
+.template-4 { background-image: url(../images/templates/template-4.png); }
+.template-5 { background-image: url(../images/templates/template-5.png); }
+.template-6 { background-image: url(../images/templates/template-6.jpg); }
+.template-7 { background-image: url(../images/templates/template-7.jpg); }
+.template-8 { background-image: url(../images/templates/template-8.jpg); }
+.template-9 { background-image: url(../images/templates/template-9.jpg); }
+
+.custom-site {
+    width: 80%;
+    margin: 100px auto 60px;
+    padding: 50px 40px;
+    text-align: center;
+    background-color: rgba(0, 125, 167, 0.26);
+    border-radius: 10px;
+}
+
+.custom-site h2 {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 30px;
+}
+
+.custom-site p {
+    margin: 40px auto;
+    max-width: 1000px;
+    font-size: 20px;
+    line-height: 1.9;
+}
+
+/* ==========================================================================
+   Pricing page
+   ========================================================================== */
+
+.pricing {
+    width: 85%;
+    margin: 100px auto;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+}
+
+.price-card {
+    padding-bottom: 40px;
+    color: #111;
+    background-color: var(--white);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.price-card:hover {
+    transform: scale(1.06);
+    box-shadow: 0 16px 16px var(--blue);
+}
+
+.price-image {
+    height: 140px;
+    background-size: cover;
+    background-position: center;
+}
+
+.price-image--shrimp    { background-image: url(../images/tier-shrimp.jpg); }
+.price-image--goldfish  { background-image: url(../images/tier-goldfish.jpg); }
+.price-image--spearfish { background-image: url(../images/tier-spearfish.jpg); }
+.price-image--shark     { background-image: url(../images/tier-shark.jpg); }
+.price-image--megalodon { background-image: url(../images/tier-megalodon.jpg); }
+
+.price-name {
+    padding: 24px 10px;
+    text-align: center;
+    background-color: rgba(0, 52, 89, 0.06);
+}
+
+.price-name h2 {
+    font-size: 20px;
+}
+
+.price-name p {
+    font-size: 12px;
+}
+
+.price-amount {
+    padding: 32px 10px 28px;
+    text-align: center;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.34);
+}
+
+.price-amount strong {
+    display: block;
+    font-size: clamp(30px, 3vw, 48px);
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.price-amount p {
+    margin-top: 6px;
+    color: rgba(0, 0, 0, 0.58);
+}
+
+.price-features {
+    margin-top: 32px;
+    padding: 0 12px;
+    list-style: none;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.price-features li + li {
+    margin-top: 12px;
+}
+
+.price-features li::before {
+    content: "\2666";
+    margin-right: 6px;
+    color: var(--blue);
+}
+
+/* ==========================================================================
+   Previous Work page
+   ========================================================================== */
+
+.page-subtitle {
+    margin: 10px 0 80px;
+    text-align: center;
+    color: var(--text-faint);
+}
+
+/* ==========================================================================
+   Privacy Policy page
+   ========================================================================== */
+
+.policy {
+    width: min(90%, 900px);
+    margin: 0 auto 100px;
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.policy h2 {
+    margin: 40px 0 12px;
+    font-size: 25px;
+    text-align: center;
+}
+
+.policy p {
+    margin-top: 20px;
+}
+
+.policy .lead-in {
+    font-style: italic;
+    color: var(--text-soft);
+}
+
+.policy ul {
+    margin-top: 12px;
+    padding-left: 30px;
+}
+
+.policy li + li {
+    margin-top: 8px;
+}
+
+/* ==========================================================================
+   Sitemap page
+   ========================================================================== */
+
+.sitemap {
+    width: min(90%, 900px);
+    margin: 60px auto 100px;
+}
+
+.sitemap img {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+}
+
+.sitemap-links {
+    margin-top: 32px;
+    padding-left: 24px;
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+.sitemap-links ul {
+    padding-left: 24px;
+}
+
+.sitemap-links a {
+    color: var(--sky);
+}
+
+.sitemap-links a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+.site-footer {
+    min-height: 500px;
+    background: var(--navy-darkest) url(../images/footer-wave.png) center bottom / 100% auto no-repeat;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 30px 20px 60px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 16px;
+}
+
+.footer-links p + p {
+    margin-top: 12px;
+}
+
+.footer-links a:hover {
+    color: var(--sky);
+}
+
+.social-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 20px;
+    border-radius: 16px;
+}
+
+.social-link:hover {
+    background-color: var(--blue);
+}
+
+.social-link img {
+    width: 30px;
+    height: 30px;
+}
+
+.contact-form {
+    width: min(100%, 340px);
+    margin: 0 auto;
+    padding: 20px;
+    color: #111;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 24px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    font: inherit;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #66afe9;
+    outline: none;
+    box-shadow: 0 0 5px rgba(102, 175, 233, 0.5);
+}
+
+.contact-form button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    color: var(--white);
+    background-color: #28a745;
+    border-radius: 3px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #218838;
+}
+
+.form-note {
+    margin-top: 12px;
+    font-size: 14px;
+    text-align: center;
+    color: #1d6b33;
+}
+
+.copyright {
+    padding: 0 10px 10px;
+    text-align: right;
+}
+
+/* ==========================================================================
+   Tablet
+   ========================================================================== */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .logo {
+        background-position: center;
+    }
+
+    .nav-links a {
+        padding: 14px 16px;
+    }
+
+    .home-hero {
+        min-height: 520px;
+        background-attachment: scroll;
+    }
+
+    .about-us {
+        flex-direction: column;
+        padding: 24px;
+    }
+
+    .about-us-image {
+        min-height: 320px;
+    }
+
+    .about-us-text h1 + p {
+        margin-top: 32px;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        max-width: 520px;
+        margin-bottom: 100px;
+    }
+
+    .services-hero {
+        width: 90%;
+        height: 320px;
+    }
+
+    .gallery,
+    .gallery--wide {
+        width: 90%;
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 240px;
+    }
+
+    .custom-site {
+        width: 90%;
+        padding: 36px 20px;
+    }
+
+    .custom-site p {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    .pricing {
+        width: 90%;
+        margin: 60px auto;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ==========================================================================
+   Phone
+   ========================================================================== */
+
+@media (max-width: 600px) {
+
+    .nav-links {
+        gap: 0;
+    }
+
+    .nav-links a {
+        padding: 12px 10px;
+    }
+
+    .dropdown {
+        width: 170px;
+    }
+
+    .has-dropdown:last-of-type .dropdown {
+        left: auto;
+        right: 0;
+    }
+
+    .home-about-card {
+        width: 100%;
+        padding: 28px 20px;
+        border-radius: 28px;
+    }
+
+    .home-about-card p {
+        font-size: 17px;
+    }
+
+    .about-us {
+        width: 92%;
+    }
+
+    .about-us-text h1 {
+        letter-spacing: 6px;
+    }
+
+    .gallery,
+    .gallery--wide {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 220px;
+    }
+
+    .pricing {
+        grid-template-columns: 1fr;
+        max-width: 360px;
+    }
+
+    .social-links {
+        flex-wrap: wrap;
+    }
+
+    .copyright {
+        text-align: center;
+    }
+}

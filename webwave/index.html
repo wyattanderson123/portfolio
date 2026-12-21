@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WebWave Creations | Web Design</title>
+    <meta name="description" content="WebWave Creations, a fictional web design business site built as a team class project.">
+    <link rel="icon" type="image/png" href="images/favicon-wave.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/webwave.css">
+    <script src="js/webwave.js" defer></script>
+</head>
+<body>
+    <div class="project-banner">
+        <span>WebWave Creations is a fictional business, built as a three-person team class project.</span>
+        <a href="../index.html#projects">&larr; Back to Wyatt's portfolio</a>
+    </div>
+
+    <nav class="navbar">
+        <a class="logo" href="index.html" aria-label="WebWave Creations home"></a>
+        <ul class="nav-links">
+            <li class="has-dropdown">
+                <a href="about.html">About Us</a>
+                <ul class="dropdown">
+                    <li><a href="previous-work.html">Previous Work</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="services.html">Services</a>
+                <ul class="dropdown">
+                    <li><a href="pricing.html">Pricing</a></li>
+                </ul>
+            </li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="sale-banner">
+        <strong>SALE FOR NEW CUSTOMERS</strong>
+        <span>Up to 15% Off</span>
+    </div>
+
+    <header class="home-hero">
+        <h1>TIRED OF BORING<br>WEBSITES?</h1>
+        <a class="pill-button" href="#contact">Let Us Help!</a>
+    </header>
+
+    <section class="home-about">
+        <div class="home-about-card">
+            <h2>About WebWave Creations</h2>
+            <p>Our goal is to craft digital experiences that inspire. From concept to reality, our team brings your vision to life with creativity, expertise, and dedication. Let's innovate together.</p>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="social-links">
+                <div class="footer-links">
+                    <p><a href="about.html">About</a></p>
+                    <p><a href="privacy-policy.html">Privacy Policy</a></p>
+                    <p><a href="sitemap.html">Sitemap</a></p>
+                </div>
+                <a class="social-link" href="#" aria-label="Facebook (demo link)">
+                    <img src="images/icons/facebook.svg" alt="">
+                    <span>Facebook</span>
+                </a>
+                <a class="social-link" href="#" aria-label="Instagram (demo link)">
+                    <img src="images/icons/instagram.svg" alt="">
+                    <span>Instagram</span>
+                </a>
+                <a class="social-link" href="#" aria-label="LinkedIn (demo link)">
+                    <img src="images/icons/linkedin.svg" alt="">
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+
+            <div class="contact-form" id="contact">
+                <h2>Send Us an Email!</h2>
+                <form aria-label="Contact form">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="website">Website:</label>
+                        <input type="url" id="website" name="website" placeholder="Your Website">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </div>
+
+        <p class="copyright">&copy; 2024 WebWave Creations</p>
+    </footer>
+</body>
+</html>
